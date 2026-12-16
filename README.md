@@ -10,6 +10,9 @@
 **Disclosures:** **100% Permissive Open-Source Models (`Apache-2.0` / `MIT`)** · **Proprietary Training Data: No** · **Live `PoseBusters` Pass Rate: `200 / 200` (`100.0%`)**
 
 ---
+<img width="2700" height="3600" alt="image" src="https://github.com/user-attachments/assets/b1f3304a-00ca-4a7a-91e8-dd046a3fcf6b" />
+picture 1: Title
+---
 
 ## 1. Executive Summary
 
@@ -123,5 +126,5 @@ In line with the challenge goal of clarifying where current workflows succeed an
 
 
 <img width="1447" height="711" alt="image" src="https://github.com/user-attachments/assets/7915761c-ddd0-48cc-809c-9d66d130eafc" />
-picture 1: for sample analysis: CΑ-SUPERPOSED 3-MODEL LIGAND & POCKET OVERLAY - 9QS2 × 9QS2_A1I9X
+picture 2: for sample analysis: CΑ-SUPERPOSED 3-MODEL LIGAND & POCKET OVERLAY - 9QS2 × 9QS2_A1I9X
 
