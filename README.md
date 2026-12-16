@@ -128,3 +128,8 @@ In line with the challenge goal of clarifying where current workflows succeed an
 <img width="1447" height="711" alt="image" src="https://github.com/user-attachments/assets/7915761c-ddd0-48cc-809c-9d66d130eafc" />
 picture 2: for sample analysis: CΑ-SUPERPOSED 3-MODEL LIGAND & POCKET OVERLAY - 9QS2 × 9QS2_A1I9X
 
+---
+
+<img width="731" height="491" alt="image" src="https://github.com/user-attachments/assets/33b3db2d-2b3e-49f3-9f64-6ff0801a647d" />
+picture 3: sample analysis: 3D CO-FOLDED COMPLEX / blind_challenge_090 / OpenFold3 · Apache-2.0 / C16H20FN5O3 · 1649 atoms
+
