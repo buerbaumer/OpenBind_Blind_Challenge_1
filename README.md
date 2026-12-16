@@ -1,6 +1,6 @@
 # Co-Folding for Zika NS2B–NS3: Multi-Architecture Ensemble Consensus, Ligand-Stripped Holo Receptor Conditioning, and High-Occupancy Crystal Arbitration
 
-written by Harald Bürbaumer and quality checked and by GPT Astra 6 and GEMINI Carbon
+*Written by Harald Bürbaumer and quality-checked by GPT Astra 6 and GEMINI Carbon*
 
 **OpenBind Blind Challenge 1 — Structure Prediction Track (`29HN`, 400 Blinded Ligands)**  
 **Team / Leaderboard Alias:** `silicocure.com` (`https://huggingface.co/silicocure` · Silicocure FlexCo)  
