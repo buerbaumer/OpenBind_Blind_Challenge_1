@@ -12,7 +12,7 @@
 ---
 <img width="2700" height="3600" alt="image" src="https://github.com/user-attachments/assets/b1f3304a-00ca-4a7a-91e8-dd046a3fcf6b" />
 
-picture 1: Title and Marketing View
+*picture 1: Title and Marketing View*
 ---
 
 ## 1. Executive Summary
@@ -125,14 +125,22 @@ In line with the challenge goal of clarifying where current workflows succeed an
 * **Compute Infrastructure:** Executed on AWS EC2 single-GPU instances (`g7e.2xlarge` NVIDIA RTX PRO 6000 Blackwell and `g7.2xlarge` NVIDIA RTX PRO 4500 Blackwell in `eu-central-1`, bounded by automated UTC wall-clock shutdown guards; Phase-3 holo-template inference and official `OST` container verification completed in `29.03 min` at `\$1.33` compute cost) paired with local 8-core Apple Silicon (`M5`) multiprocessing for `Gemmi`, `RDKit`, and `PoseBusters` validation.
 * **Open-Source Software & Licenses:** `Protenix v1.0.0` (`Apache-2.0`), `OpenFold3 v0.5.1 / OpenBind-0` (`Apache-2.0`), `Boltz-2 v2.2.1` (`MIT`), `OpenStructure v2.12.0` (`LGPL/Apache`), `PoseBusters v0.6.5` (`BSD-3-Clause`), `RDKit 2025/2026` (`BSD-3-Clause`), `Gemmi v0.7.5` (`MPL-2.0`).
 
+---
 
 <img width="1447" height="711" alt="image" src="https://github.com/user-attachments/assets/7915761c-ddd0-48cc-809c-9d66d130eafc" />
 
-picture 2: for sample analysis: CΑ-SUPERPOSED 3-MODEL LIGAND & POCKET OVERLAY - 9QS2 × 9QS2_A1I9X
+*picture 2: for sample analysis: CΑ-SUPERPOSED 3-MODEL LIGAND & POCKET OVERLAY - 9QS2 × 9QS2_A1I9X*
 
 ---
 
 <img width="731" height="491" alt="image" src="https://github.com/user-attachments/assets/33b3db2d-2b3e-49f3-9f64-6ff0801a647d" />
 
-picture 3: sample analysis: 3D CO-FOLDED COMPLEX / blind_challenge_090 / OpenFold3 · Apache-2.0 / C16H20FN5O3 · 1649 atoms
+*picture 3: sample analysis: 3D CO-FOLDED COMPLEX / blind_challenge_090 / OpenFold3 · Apache-2.0 / C16H20FN5O3 · 1649 atoms*
+
+---
+
+## Movie for Top-Management and Investors
+
+https://github.com/user-attachments/assets/5803d1d6-6f5e-414e-9cb7-8c297446e812
+
 
