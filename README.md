@@ -48,7 +48,7 @@ All predictions use the heterodimeric `29HN` construct (`Chain A`: NS2B cofactor
 | **Pool 3: Template-Free Induced Fit** | `Protenix v1.0.0` (`protenix_base_20250630_v1.0.0`) | `Apache-2.0` (`2025-06-30`) | `5` seeds (`101–105`) $\times$ `5` samples, `--use_template false` to permit unconstrained `NS2B` $\beta$-hairpin and `B:Tyr161` conformational adaptation | `400` ligands |
 | **Pool 4: Cross-Architecture Baseline** | `OpenFold3 v0.5.1` (`of3-ob-2025-06-30-174k.pt`) | `Apache-2.0` (`2025-06-30`) | `1–4` seeds $\times$ `5` diffusion samples, template-free (`1,704` four-layer-valid poses across `400 / 400` compounds) | `400` ligands |
 | **Pool 5: Closed-State Holo Receptor Conditioning** | `Protenix v1.0.0` (`protenix_base_20250630_v1.0.0 --use_template true`) | `Apache-2.0` (`2025-06-30`) | `3` seeds (`301–303`) $\times$ `5` samples (+ fast-TFG chiral seeds `304–305`), conditioned on **4-slot closed-state Zika holo receptor mmCIFs with 100% of ligand, water, and ion atoms removed** (`153` curated 2-chain NS2B–NS3 donors; `135` strictly $\le$ `2025-06-30`) | `12` Unseen-12 + `22` priority unlocked targets |
-| **Pool 6: 3rd-Architecture Arbitration** | `Boltz-2 v2.2.1` (`boltz2_conf.ckpt`) | `MIT` (`2023-06-01`) | `3` seeds (`501–503`) $\times$ `5` samples, `10` recycles, `200` steps ($\text{step\_scale}=1.50$), `29HN` polymer template | `29` high-disagreement targets |
+| **Pool 6: 3rd-Architecture Arbitration** | `Boltz-2 v2.2.1` (`boltz2_conf.ckpt`) | `MIT` (`2023-06-01`) | `3` seeds (`501–503`) $\times$ `5` samples, `10` recycles, `200` steps (1.50), `29HN` polymer template | `29` high-disagreement targets |
 
 *(Non-permissive checkpoints such as `protenix-v2` were excluded.)*
 
