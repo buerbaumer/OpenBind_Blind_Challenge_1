@@ -3,7 +3,9 @@
 *Written by Harald Bürbaumer and quality-checked by GPT Astra 6 and GEMINI Carbon*
 
 **OpenBind Blind Challenge 1 — Structure Prediction Track (`29HN`, 400 Blinded Ligands)**  
-**Team / Leaderboard Alias:** `silicocure.com` (`https://huggingface.co/silicocure` · Silicocure FlexCo)  
+
+**Challenge & Live Leaderboard:** [OpenBind Blind Challenge 1](https://huggingface.co/spaces/openadmet/openbind-blind-challenge-1) — Structure Prediction Track (`29HN`, 400 Blinded Ligands · OpenADMET × ASAP Discovery)  
+**Team / Leaderboard Alias:** `silicocure.com` ([huggingface.co/silicocure](https://huggingface.co/silicocure) · Silicocure FlexCo)
 **Final Submission Archive (`Update-09`):** `SHA-256: dfbd00edc0ae0811f49e1916cfab20249f9fd063b15fe1621f301b439ebe1dc0` (`12,949,678` bytes)  
 **Disclosures:** **100% Permissive Open-Source Models (`Apache-2.0` / `MIT`)** · **Proprietary Training Data: No** · **Live `PoseBusters` Pass Rate: `200 / 200` (`100.0%`)**
 
