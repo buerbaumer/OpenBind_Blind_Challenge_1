@@ -8,8 +8,7 @@
 **Disclosures:** **100% Permissive Open-Source Models (`Apache-2.0` / `MIT`)** · **Proprietary Training Data: No** · **Live `PoseBusters` Pass Rate: `200 / 200` (`100.0%`)**
 
 ---
-
-## 1. TL;DR — How We Docked 400 Ligands Without Breaking Any Bonds (or the Bank)
+## 1. Executive Summary — How We Docked 400 Ligands Without Breaking Any Bonds (or the Bank)
 
 Zika virus NS2B–NS3 protease (`29HN`) is deceptively polite: its catalytic triad sits in a well-behaved closed `P4322` crystal form, right up until an apo side chain (`B:Tyr161` or the `NS2B` $\beta$-hairpin) quietly photobombs the sub-pocket, flips a symmetric fragment by $180^\circ$, or inverts a chiral center while smiling with an `ipTM` of `0.93`.
 
